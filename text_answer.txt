@@ -1,0 +1,49 @@
+1.
+Sau khi hoàn thành môn Lập trình Thiết bị Di động,
+mong muốn lớn nhất của tôi
+là có đủ kiến thức và kỹ năng
+để tự phát triển các ứng dụng di động cơ bản (mobile app)
+cho các dự án cá nhân của mình.
+
+Điều này giúp tôi không bị phụ thuộc vào bên thứ ba
+khi cần một giao diện người dùng di động (mobile UI)
+cho các hệ thống Backend mà tôi đang phát triển.
+
+Về mặt định hướng nghề nghiệp,
+dù hiện tại tôi tập trung vào vai trò Backend Developer,
+tôi tin rằng việc hiểu rõ về lập trình di động mang lại lợi thế đáng kể.
+Cụ thể, nó giúp tôi tăng cường khả năng giao tiếp và thiết kế hệ thống
+hiểu cách ứng dụng di động (client) tương tác với API (server)
+sẽ giúp tôi thiết kế các API Backend hiệu quả hơn,
+tối ưu hơn về mặt hiệu năng và bảo mật,
+đặc biệt khi xử lý dữ liệu cho thiết bị di động.
+
+2.
+Tôi cho rằng lập trình di động sẽ tiếp tục phát triển mạnh mẽ trong 10 năm tới,
+nhưng sẽ có sự chuyển dịch đáng kể về tính chất công việc
+
+Vì
+
+Vị trí không thể thay thế của Nền tảng di động
+Mobile vẫn là giao diện chính
+Dù công nghệ có thay đổi,
+điện thoại thông minh vẫn là thiết bị cá nhân
+được sử dụng nhiều nhất cho mọi hoạt động từ giao tiếp, thanh toán, đến giải trí.
+Nhu cầu về các ứng dụng chuyên biệt,
+tối ưu hóa trải nghiệm người dùng (UX/UI)
+và tận dụng phần cứng độc quyền của thiết bị (camera, cảm biến, GPS)
+sẽ luôn cần đến các Mobile Developer có trình độ chuyên môn cao.
+
+Thách thức từ Công nghệ mới (AI Agent)
+Thay thế các ứng dụng đơn giản sự phát triển của AI Agent
+có thể dần thay thế nhu cầu cho các ứng dụng di động đơn giản,
+chỉ có một chức năng cơ bản.
+Người dùng có thể chỉ cần ra lệnh cho AI và một ứng dụng được tạo ra.
+Nhu cầu Dev sẽ tập trung vào Chất lượng
+Điều này sẽ tạo ra sự phân hóa rõ rệt trong ngành.
+Mobile Developer sẽ cần chuyển từ việc xây dựng ứng dụng cơ bản sang
+Tích hợp AI/ML xây dựng ứng dụng là cổng giao tiếp với các mô hình AI phức tạp,
+yêu cầu kiến thức về tối ưu hóa tính toán trên thiết bị.
+Phát triển các ứng dụng cấp độ Doanh nghiệp
+Ứng dụng quản lý nội bộ, bảo mật cao,
+và yêu cầu tích hợp sâu với các hệ thống Backend phức tạp.

@@ -1,0 +1,25 @@
+1.
+nullable cho phép một biến có thể có thêm tùy chọn null
+
+2.
+2.1
+khi nào nên dùng nullable
+- dữ liệu tùy chọn
+- giá trị lỗi (trả về từ một hàm tìm kiếm .v.v.)
+- khởi tạo chậm (khi không thể khởi tạo giá trị ngay lập tức)
+
+2.2
+khi nào không nên dùng nullable
+- dữ liệu bắt buộc (khi một biến luôn phải có giá trị hợp lệ)
+- tránh logic phức tạp khi xử lý nullable
+
+
+3. 
+3.1 toán tử safe call ?.
+object?.meber
+
+3.2 toán tử Elvis ?:
+val inputName String? = getUserInputName()
+val name String = inputName ?: "guest"
+
+
